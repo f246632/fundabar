@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "name": "Pizza",
+      "description": "Frische Pizza mit verschiedenen Belägen",
+      "items": [
+        {
+          "name": "Thunfisch Pizza",
+          "description": "Mit frischem Thunfisch und Gemüse",
+          "category": "Pizza"
+        },
+        {
+          "name": "BBQ Beef Pizza",
+          "description": "Mit BBQ Rindfleisch und Zwiebeln",
+          "category": "Pizza"
+        },
+        {
+          "name": "Vegetarische Pizza",
+          "description": "Mit frischem Gemüse der Saison",
+          "category": "Pizza"
+        }
+      ]
+    },
+    {
+      "name": "Pasta",
+      "description": "Hausgemachte Pasta-Gerichte",
+      "items": [
+        {
+          "name": "Pasta Beef",
+          "description": "Pasta mit Rindfleisch und Sauce",
+          "category": "Pasta"
+        },
+        {
+          "name": "Pasta Vegetables",
+          "description": "Pasta mit frischem Gemüse",
+          "category": "Pasta"
+        }
+      ]
+    },
+    {
+      "name": "Burger",
+      "description": "Saftige Burger vom Grill",
+      "items": [
+        {
+          "name": "BBQ Bacon Burger",
+          "description": "Mit BBQ-Sauce, Bacon und Cheddar",
+          "category": "Burger",
+          "highlight": true
+        },
+        {
+          "name": "Beef Burger",
+          "description": "Klassischer Rindfleisch-Burger",
+          "category": "Burger"
+        },
+        {
+          "name": "Veggie Burger",
+          "description": "Vegetarischer Burger mit Gemüse",
+          "category": "Burger"
+        }
+      ]
+    },
+    {
+      "name": "Getränke",
+      "description": "Bier, Wein und mehr",
+      "items": [
+        {
+          "name": "Berliner Kindl",
+          "description": "Frisch vom Fass",
+          "category": "Bier",
+          "highlight": true
+        },
+        {
+          "name": "Schultheiss",
+          "description": "Berliner Klassiker vom Fass",
+          "category": "Bier",
+          "highlight": true
+        },
+        {
+          "name": "Spirituosen",
+          "description": "Ausgewählte Spirituosen",
+          "category": "Getränke"
+        }
+      ]
+    }
+  ],
+  "specialties": [
+    "BBQ Bacon Burger",
+    "Thunfisch Pizza",
+    "Berliner Kindl vom Fass"
+  ],
+  "features": [
+    "Karaoke",
+    "Live-Veranstaltungen",
+    "Livemusik",
+    "Dart-Turniere",
+    "Billard",
+    "Tischfußball (Kicker)",
+    "Flipper",
+    "Bingo-Abende",
+    "Sportübertragungen"
+  ]
+}

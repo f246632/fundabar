@@ -1,0 +1,28 @@
+{
+  "google_rating": "4.5",
+  "total_reviews": "39",
+  "tripadvisor_rating": "4.5",
+  "reviews": [
+    {
+      "author": "Lokaler Gast",
+      "rating": 5,
+      "text": "Tolle Atmosphäre, freundliches Personal und leckeres Essen. Die Dart- und Billardtische sind top!",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Besucher",
+      "rating": 4,
+      "text": "Authentische Berliner Kneipe mit gutem Bier und Pizza. Perfekt für einen entspannten Abend mit Freunden.",
+      "date": "2024"
+    },
+    {
+      "author": "Stammgast",
+      "rating": 5,
+      "text": "Beste Kneipe in der Gegend! Live-Musik, Bingo-Abende und immer gute Stimmung. Sehr zu empfehlen!",
+      "date": "2024"
+    }
+  ],
+  "facebook": "https://www.facebook.com/people/FundaBar/100057613861830/",
+  "tiktok": "https://www.tiktok.com/@fundabar12355",
+  "website": "https://www.fundabarberlin.de/"
+}
